@@ -167,6 +167,12 @@
         .rating-card .big { margin: 0; font-family: var(--mono); font-size: 64px; font-weight: 600; color: #F4EEDF; line-height: 1; }
         .rating-card .stars { margin-top: 8px; color: #C9A86A; }
         .rating-card p { color: #C9C2B0; }
+        .stat-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+        .stat-row div { flex: 1 1 160px; background: var(--green-card); border: 1px solid var(--green-line); border-radius: 6px; padding: 18px; }
+        .stat-row b { display: block; font-family: var(--mono); font-size: 30px; font-weight: 600; color: #F4EEDF; line-height: 1.1; }
+        .stat-row span { font-size: 17px; color: #C9C2B0; }
+        .stat-note { margin: 12px 0 0; font-family: var(--mono); font-size: 13px; color: #9AA79C; }
+        .win blockquote { font-size: 20px; }
         .wins-links { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 24px; }
 
         /* Who + How */
@@ -316,19 +322,30 @@
                         <p class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
                         <p>Every Google review so far is five stars, from Clarksville and Fort Campbell clients.</p>
                     </div>
-                    <!-- CLIENT WIN CARDS: add real quotes from the portal's Share Your Win (with permission).
-                    <figure class="win win-feature">
-                        <p class="result">[RESULT]</p>
-                        <blockquote>"[Client quote, in their words]"</blockquote>
-                        <figcaption>[First name] &middot; [time with Functionally Fitness]</figcaption>
+                    <figure class="win">
+                        <p class="result">45 &rarr; 90 lb</p>
+                        <blockquote>Chest press doubled in 9 weeks, for a client training around a full-time work schedule.</blockquote>
+                        <figcaption>Logged in the client portal &middot; Sep&ndash;Nov 2026</figcaption>
                     </figure>
                     <figure class="win">
-                        <p class="result">[RESULT]</p>
-                        <blockquote>"[Client quote]"</blockquote>
-                        <figcaption>[First name]</figcaption>
+                        <p class="result">305 &rarr; 365 lb</p>
+                        <blockquote>Deadlift up 60 lb in two weeks of powerlifting meet prep.</blockquote>
+                        <figcaption>Logged in the client portal &middot; Nov 2026</figcaption>
                     </figure>
-                    -->
+                    <figure class="win">
+                        <p class="result">30 &rarr; 70 lb</p>
+                        <blockquote>Cable row more than doubled in 7 weeks on a fat-loss program.</blockquote>
+                        <figcaption>Logged in the client portal &middot; Sep&ndash;Nov 2026</figcaption>
+                    </figure>
                 </div>
+                <div class="stat-row">
+                    <div><b>1,843</b><span>sets logged by clients</span></div>
+                    <div><b>81</b><span>training sessions</span></div>
+                    <div><b>16 of 21</b><span>tracked lifts went up</span></div>
+                    <div><b>+70%</b><span>median strength gain</span></div>
+                    <div><b>87%</b><span>of logged meals on plan</span></div>
+                </div>
+                <p class="stat-note">Real numbers from the Functionally Fitness client portal, August to November 2026.</p>
                 <div class="wins-links">
                     <a href="https://www.google.com/maps/search/?api=1&query=Functionally+Fitness+1124+Charles+Thomas+Dr+Clarksville+TN" target="_blank" rel="noopener" class="btn btn-gold">Read Our Google Reviews</a>
                     <a href="https://www.google.com/maps/search/?api=1&query=Functionally+Fitness+1124+Charles+Thomas+Dr+Clarksville+TN" target="_blank" rel="noopener" class="btn btn-outline-light">Client? Leave a Review</a>
