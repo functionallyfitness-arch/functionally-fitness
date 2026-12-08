@@ -32,7 +32,7 @@
         ],
         "email": "functionallyfitness@gmail.com",
         "telephone": "+1-719-963-2122",
-        "priceRange": "$99-$499 per month",
+        "priceRange": "$75-$599",
         "currenciesAccepted": "USD",
         "address": {
             "@type": "PostalAddress",
@@ -54,10 +54,11 @@
             "@type": "OfferCatalog",
             "name": "Training Plans",
             "itemListElement": [
-                { "@type": "Offer", "name": "Tier 1 Starter: Online Coaching", "price": "99", "priceCurrency": "USD", "url": "https://functionallyfitness.com/#plans" },
-                { "@type": "Offer", "name": "Tier 2 Pro: In-Person Training", "price": "249", "priceCurrency": "USD", "url": "https://functionallyfitness.com/#plans" },
-                { "@type": "Offer", "name": "Tier 3 Elite: In-Person Training", "price": "499", "priceCurrency": "USD", "url": "https://functionallyfitness.com/#plans" },
-                { "@type": "Offer", "name": "Nutrition Guidance Add-On", "price": "75", "priceCurrency": "USD", "url": "https://functionallyfitness.com/#plans" }
+                { "@type": "Offer", "name": "Online Coaching", "price": "129", "priceCurrency": "USD", "url": "https://functionallyfitness.com/#plans" },
+                { "@type": "Offer", "name": "Pro: In-Person Training (1x/week)", "price": "299", "priceCurrency": "USD", "url": "https://functionallyfitness.com/#plans" },
+                { "@type": "Offer", "name": "Elite: In-Person Training (2x/week)", "price": "599", "priceCurrency": "USD", "url": "https://functionallyfitness.com/#plans" },
+                { "@type": "Offer", "name": "Single Session", "price": "85", "priceCurrency": "USD", "url": "https://functionallyfitness.com/#plans" },
+                { "@type": "Offer", "name": "Nutrition Coaching Add-On", "price": "75", "priceCurrency": "USD", "url": "https://functionallyfitness.com/#plans" }
             ]
         },
         "potentialAction": {
@@ -732,6 +733,27 @@
         .price span {
             font-size: 0.5em;
             color: #555;
+        }
+
+        .price.duo {
+            font-size: 1.9rem;
+        }
+
+        .plan-math {
+            color: var(--accent-color);
+            font-weight: 700;
+            margin: 0 0 0.75rem;
+        }
+
+        .plan-math:last-of-type {
+            margin-bottom: 2rem;
+        }
+
+        .deals-line {
+            text-align: center;
+            margin-top: 2.5rem;
+            color: #555;
+            font-size: 1.05rem;
         }
 
         .plan-features {
@@ -1510,7 +1532,7 @@
             t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
             y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         })(window, document, "clarity", "script", "zpww9hqo1q");
-        // Tag clicks on the Tier 2 Pro Subscribe link so those visits can be filtered in Clarity
+        // Tag clicks on the Pro Subscribe link so those visits can be filtered in Clarity
         document.addEventListener('click', function (e) {
             var link = e.target.closest && e.target.closest('a[href*="square.link/u/W8YvNyF7"]');
             if (link && window.clarity) window.clarity('event', 'pro_subscribe_click');
@@ -1559,14 +1581,14 @@
             <div class="options-grid">
                 <div class="option-card">
                     <img src="images/online-coaching-new.jpg" alt="Online Coaching">
-                    <p class="option-tier">Tier 1</p>
+                    <p class="option-tier">Online</p>
                     <h3>Online Coaching</h3>
                     <p>Train remotely with personalized programming and form check-ins. Perfect for those with flexible schedules or who prefer home training.</p>
                     <a href="#plans" class="btn btn-primary" style="margin: 1.5rem 1.5rem 0;">See Plans</a>
                 </div>
                 <div class="option-card">
                     <img src="images/in-person-training-new.jpg" alt="In-Person Training Sessions">
-                    <p class="option-tier">Tier 2 &amp; up</p>
+                    <p class="option-tier">Pro &amp; Elite</p>
                     <h3>In-Person Sessions</h3>
                     <p>One-on-one coaching in our facility. Get immediate feedback, correction, and hands-on guidance for maximum results and safety.</p>
                     <a href="#plans" class="btn btn-primary" style="margin: 1.5rem 1.5rem 0;">See Plans</a>
@@ -1592,72 +1614,107 @@
             <h2>Choose Your Plan</h2>
             <div class="plans-grid">
                 <div class="plan-card">
-                    <p class="plan-tier">Tier 1 &middot; Online Coaching</p>
-                    <h3>Starter</h3>
-                    <div class="price">$99<span>/month</span></div>
+                    <p class="plan-tier">Online Coaching</p>
+                    <h3>Online Coaching</h3>
+                    <div class="price">$129<span>/month</span></div>
                     <ul class="plan-features">
-                        <li>2 Sessions per Month</li>
-                        <li>Program Design</li>
-                        <li>Form Corrections</li>
+                        <li>Custom Program</li>
+                        <li>Weekly Check-Ins</li>
+                        <li>Client Portal Access</li>
+                        <li>Form Review</li>
                         <li>Progress Tracking</li>
-                        <li>Email Support</li>
                     </ul>
                     <div class="plan-actions">
-                        <a href="https://square.link/u/ylHL6In1" class="btn btn-primary btn-large" target="_blank" rel="noopener">Subscribe $99/mo</a>
+                        <!-- Square checkout (Online Coaching $129): existing link kept as placeholder; swap in the new Square link when ready -->
+                        <a href="https://square.link/u/ylHL6In1" class="btn btn-primary btn-large" target="_blank" rel="noopener">Subscribe $129/mo</a>
                         <a href="https://calendar.app.google/uceB14mhh3rDk57X7" class="btn btn-secondary" target="_blank" rel="noopener">Questions First?</a>
                     </div>
                     <p class="plan-terms">Select <strong>Subscription</strong> at checkout. Billed monthly. Cancel anytime with 30 days&rsquo; written notice. A short health intake opens right after checkout.</p>
                 </div>
                 <div class="plan-card featured">
                     <div class="featured-badge">MOST POPULAR</div>
-                    <p class="plan-tier">Tier 2 &middot; In-Person</p>
+                    <p class="plan-tier">Pro &middot; 1x/Week In-Person</p>
                     <h3>Pro</h3>
-                    <div class="price">$249<span>/month</span></div>
+                    <div class="price duo">$249 <span>founding /</span> $299 <span>regular /mo</span></div>
                     <ul class="plan-features">
-                        <li>Up to 4 Sessions per Month</li>
+                        <li>1 In-Person Session per Week</li>
                         <li>Personalized Programming</li>
                         <li>Nutrition Guidance</li>
                         <li>Monthly Assessments</li>
                         <li>Priority Support</li>
-                        <li>Online Access 24/7</li>
+                        <li>Client Portal Access</li>
                     </ul>
+                    <p class="plan-math">4+ sessions a month ($340+ at the single rate), nutrition included.</p>
+                    <p class="plan-math">Nutrition coaching ($75/mo value) included. January founding cohort: 5 spots, enrollment Dec 26 to Jan 9. Founders lock in $249/mo for as long as they stay.</p>
                     <div class="plan-actions">
-                        <a href="https://square.link/u/W8YvNyF7" class="btn btn-primary btn-large" target="_blank" rel="noopener">Subscribe $249/mo</a>
+                        <!-- Square checkout (Pro): existing link kept as placeholder; swap in the new Square link when ready -->
+                        <a href="https://square.link/u/W8YvNyF7" class="btn btn-primary btn-large" target="_blank" rel="noopener">Subscribe $299/mo</a>
                         <a href="https://calendar.app.google/uceB14mhh3rDk57X7" class="btn btn-secondary" target="_blank" rel="noopener">Questions First?</a>
                     </div>
                     <p class="plan-terms">Select <strong>Subscription</strong> at checkout. Billed monthly. Cancel anytime with 30 days&rsquo; written notice. A short health intake opens right after checkout.</p>
                 </div>
                 <div class="plan-card">
-                    <p class="plan-tier">Tier 3 &middot; In-Person</p>
+                    <p class="plan-tier">Elite &middot; 2x/Week In-Person</p>
                     <h3>Elite</h3>
-                    <div class="price">$499<span>/month</span></div>
+                    <div class="price">$599<span>/month</span></div>
                     <ul class="plan-features">
-                        <li>Up to 12 Sessions per Month</li>
-                        <li>Sport-Specific Training</li>
-                        <li>Advanced Nutrition</li>
+                        <li>2 In-Person Sessions per Week</li>
+                        <li>Full Nutrition Coaching</li>
+                        <li>1-on-1 Access Between Sessions</li>
+                        <li>Lifestyle Adjustments</li>
                         <li>Bi-weekly Assessments</li>
-                        <li>Direct Phone Access</li>
                         <li>Recovery Protocols</li>
+                        <li>3x/Week Available on Request</li>
                     </ul>
+                    <p class="plan-math">8+ sessions a month ($680+ at the single rate), full nutrition included.</p>
+                    <p class="plan-math">Nutrition coaching ($75/mo value) included.</p>
                     <div class="plan-actions">
-                        <a href="https://square.link/u/NByd55h8" class="btn btn-primary btn-large" target="_blank" rel="noopener">Subscribe $499/mo</a>
+                        <!-- Square checkout (Elite $599): existing link kept as placeholder; swap in the new Square link when ready -->
+                        <a href="https://square.link/u/NByd55h8" class="btn btn-primary btn-large" target="_blank" rel="noopener">Subscribe $599/mo</a>
                         <a href="https://calendar.app.google/uceB14mhh3rDk57X7" class="btn btn-secondary" target="_blank" rel="noopener">Questions First?</a>
                     </div>
                     <p class="plan-terms">Select <strong>Subscription</strong> at checkout. Billed monthly. Cancel anytime with 30 days&rsquo; written notice. A short health intake opens right after checkout.</p>
+                </div>
+                <div class="plan-card">
+                    <p class="plan-tier">By Application</p>
+                    <h3>Competition Prep</h3>
+                    <div class="price duo">By Application</div>
+                    <ul class="plan-features">
+                        <li>Powerlifting Meet Prep</li>
+                        <li>Peaking Program</li>
+                        <li>Gear Guidance</li>
+                        <li>I Come to You</li>
+                    </ul>
+                    <div class="plan-actions">
+                        <a href="https://calendar.app.google/uceB14mhh3rDk57X7" class="btn btn-primary btn-large" target="_blank" rel="noopener">Book a Free Consult</a>
+                    </div>
+                    <p class="plan-terms">By application only. Start with a free consult and we will map out your meet timeline together.</p>
                 </div>
             </div>
             <div class="addon-card">
                 <div class="addon-text">
                     <p class="plan-tier">Add-On</p>
-                    <h3>Nutrition Guidance <span class="addon-price">$75<span>/month</span></span></h3>
-                    <p>An individualized nutrition guide and check-ins. Add it to any plan, or take it on its own.</p>
+                    <h3>Nutrition Coaching <span class="addon-price">$75<span>/month</span></span></h3>
+                    <p>An individualized nutrition guide and check-ins. Add it to any plan, or take it on its own. Already included with Pro and Elite.</p>
                     <p class="plan-terms">Select <strong>Subscription</strong> at checkout. Billed monthly. Cancel anytime with 30 days&rsquo; written notice. A short health intake opens right after checkout.</p>
                 </div>
                 <div class="plan-actions">
+                    <!-- Square checkout (Nutrition Coaching add-on $75): existing link kept as placeholder; swap in the new Square link when ready -->
                     <a href="https://square.link/u/I1H0J2es" class="btn btn-primary btn-large" target="_blank" rel="noopener">Subscribe $75/mo</a>
                     <a href="https://calendar.app.google/uceB14mhh3rDk57X7" class="btn btn-secondary" target="_blank" rel="noopener">Questions First?</a>
                 </div>
             </div>
+            <div class="addon-card">
+                <div class="addon-text">
+                    <p class="plan-tier">One Session</p>
+                    <h3>Single Session <span class="addon-price">$85</span></h3>
+                    <p>One in-person session: a movement assessment, coached training and a clear plan for what to work on next.</p>
+                </div>
+                <div class="plan-actions">
+                    <a href="https://calendar.app.google/uceB14mhh3rDk57X7" class="btn btn-secondary" target="_blank" rel="noopener">Questions First?</a>
+                </div>
+            </div>
+            <p class="deals-line">Ways to save: prepay 3 months and get a bonus week free &middot; 10% military discount &middot; refer a friend and they get half off their first Pro month.</p>
         </div>
     </section>
 

@@ -32,7 +32,7 @@
         ],
         "email": "functionallyfitness@gmail.com",
         "telephone": "+1-719-963-2122",
-        "priceRange": "$99-$499 per month",
+        "priceRange": "$75-$599",
         "currenciesAccepted": "USD",
         "address": {
             "@type": "PostalAddress",
@@ -54,10 +54,11 @@
             "@type": "OfferCatalog",
             "name": "Training Plans",
             "itemListElement": [
-                { "@type": "Offer", "name": "Tier 1 Starter: Online Coaching", "price": "99", "priceCurrency": "USD", "url": "https://functionallyfitness.com/#plans" },
-                { "@type": "Offer", "name": "Tier 2 Pro: In-Person Training", "price": "249", "priceCurrency": "USD", "url": "https://functionallyfitness.com/#plans" },
-                { "@type": "Offer", "name": "Tier 3 Elite: In-Person Training", "price": "499", "priceCurrency": "USD", "url": "https://functionallyfitness.com/#plans" },
-                { "@type": "Offer", "name": "Nutrition Guidance Add-On", "price": "75", "priceCurrency": "USD", "url": "https://functionallyfitness.com/#plans" }
+                { "@type": "Offer", "name": "Online Coaching", "price": "129", "priceCurrency": "USD", "url": "https://functionallyfitness.com/#plans" },
+                { "@type": "Offer", "name": "Pro: In-Person Training (1x/week)", "price": "299", "priceCurrency": "USD", "url": "https://functionallyfitness.com/#plans" },
+                { "@type": "Offer", "name": "Elite: In-Person Training (2x/week)", "price": "599", "priceCurrency": "USD", "url": "https://functionallyfitness.com/#plans" },
+                { "@type": "Offer", "name": "Single Session", "price": "85", "priceCurrency": "USD", "url": "https://functionallyfitness.com/#plans" },
+                { "@type": "Offer", "name": "Nutrition Coaching Add-On", "price": "75", "priceCurrency": "USD", "url": "https://functionallyfitness.com/#plans" }
             ]
         },
         "potentialAction": {
@@ -1510,7 +1511,7 @@
             t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
             y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         })(window, document, "clarity", "script", "zpww9hqo1q");
-        // Tag clicks on the Tier 2 Pro Subscribe link so those visits can be filtered in Clarity
+        // Tag clicks on the Pro Subscribe link so those visits can be filtered in Clarity
         document.addEventListener('click', function (e) {
             var link = e.target.closest && e.target.closest('a[href*="square.link/u/W8YvNyF7"]');
             if (link && window.clarity) window.clarity('event', 'pro_subscribe_click');
