@@ -102,10 +102,11 @@ functionally-fitness/
    - Specialized Programs (specialized-programs.jpg)
    - Each card links to appropriate intake form or booking
 
-7. **Pricing Plans** — 3 Tiers
-   - **Starter** ($99/mo) — 2 sessions/month, basic features
-   - **Pro** ($249/mo) — Unlimited sessions, most popular, featured badge
-   - **Elite** ($499/mo) — Premium tier with advanced recovery protocols
+7. **Pricing Plans** — By Weekly Frequency
+   - **Online Coaching** ($129/mo) — Custom program, weekly check-ins, portal access, form review
+   - **Pro** ($299/mo; January founding cohort $249/mo locked in) — 1x/week in person, programming, nutrition guidance, monthly assessments, most popular, featured badge
+   - **Elite** ($599/mo) — 2x/week in person, full nutrition coaching, bi-weekly assessments, recovery protocols
+   - **Competition Prep** (by application), **Single Session** ($85), **Nutrition Coaching add-on** ($75/mo)
    - Each tier links to relevant Jotform intake
 
 8. **Client Portal** — Gradient Section

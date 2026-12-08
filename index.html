@@ -32,7 +32,7 @@
         ],
         "email": "functionallyfitness@gmail.com",
         "telephone": "+1-719-963-2122",
-        "priceRange": "$99-$499 per month",
+        "priceRange": "$75-$599",
         "currenciesAccepted": "USD",
         "address": {
             "@type": "PostalAddress",
@@ -54,10 +54,11 @@
             "@type": "OfferCatalog",
             "name": "Training Plans",
             "itemListElement": [
-                { "@type": "Offer", "name": "Tier 1 Starter: Online Coaching", "price": "99", "priceCurrency": "USD", "url": "https://functionallyfitness.com/#plans" },
-                { "@type": "Offer", "name": "Tier 2 Pro: In-Person Training", "price": "249", "priceCurrency": "USD", "url": "https://functionallyfitness.com/#plans" },
-                { "@type": "Offer", "name": "Tier 3 Elite: In-Person Training", "price": "499", "priceCurrency": "USD", "url": "https://functionallyfitness.com/#plans" },
-                { "@type": "Offer", "name": "Nutrition Guidance Add-On", "price": "75", "priceCurrency": "USD", "url": "https://functionallyfitness.com/#plans" }
+                { "@type": "Offer", "name": "Online Coaching", "price": "129", "priceCurrency": "USD", "url": "https://functionallyfitness.com/#plans" },
+                { "@type": "Offer", "name": "Pro: In-Person Training (1x/week)", "price": "299", "priceCurrency": "USD", "url": "https://functionallyfitness.com/#plans" },
+                { "@type": "Offer", "name": "Elite: In-Person Training (2x/week)", "price": "599", "priceCurrency": "USD", "url": "https://functionallyfitness.com/#plans" },
+                { "@type": "Offer", "name": "Single Session", "price": "85", "priceCurrency": "USD", "url": "https://functionallyfitness.com/#plans" },
+                { "@type": "Offer", "name": "Nutrition Coaching Add-On", "price": "75", "priceCurrency": "USD", "url": "https://functionallyfitness.com/#plans" }
             ]
         },
         "potentialAction": {
@@ -203,6 +204,9 @@
         .plan-actions { display: flex; flex-wrap: wrap; gap: 8px; }
         .plan-actions .btn { font-size: 13px; padding: 12px 16px; }
         .plan-terms { margin: 14px 0 0; font-size: 16px; color: var(--muted); }
+        .plan-math { flex: 1 1 100%; margin: 0; color: var(--gold-text); font-weight: 600; }
+        .plan-founding { flex: 1 1 100%; margin: 0; color: var(--green); font-weight: 700; }
+        .plan-price.small { font-size: 20px; }
 
         /* Lead magnet, FAQ, event, portal */
         .leadmagnet { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between; background: var(--parchment); border: 1px solid var(--line); border-radius: 6px; padding: 26px; }
@@ -259,7 +263,7 @@
             t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
             y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         })(window, document, "clarity", "script", "zpww9hqo1q");
-        // Tag clicks on the Tier 2 Pro Subscribe link so those visits can be filtered in Clarity
+        // Tag clicks on the Pro Subscribe link so those visits can be filtered in Clarity
         document.addEventListener('click', function (e) {
             var link = e.target.closest && e.target.closest('a[href*="square.link/u/W8YvNyF7"]');
             if (link && window.clarity) window.clarity('event', 'pro_subscribe_click');
@@ -312,16 +316,17 @@
         <section class="cohort" id="january-cohort" data-closes="2027-01-10T06:00:00Z">
             <div class="wrap">
                 <div class="cohort-copy">
-                    <p class="kicker">January 2027 &middot; Tier 2 Pro</p>
+                    <p class="kicker">January 2027 &middot; Founding Cohort</p>
                     <h2>January Cohort: 5 Spots</h2>
-                    <p>A small group on my Pro plan at $249 a month: personalized programming, nutrition guidance and monthly check-ins. Start with a free consult so we can make sure it's the right fit.</p>
+                    <p>A small group on my Pro plan: founders lock in $249 a month for as long as they stay (regular price $299). Personalized programming, nutrition guidance and monthly check-ins. Start with a free consult so we can make sure it's the right fit.</p>
                 </div>
                 <div class="cohort-facts">
                     <div><strong>SPOTS</strong><span>5 total</span></div>
                     <div><strong>ENROLLMENT</strong><span>Dec 26 to Jan 9</span></div>
-                    <div><strong>PLAN</strong><span>Pro, $249/mo</span></div>
+                    <div><strong>PLAN</strong><span>Pro, $249 founding / $299 regular</span></div>
                 </div>
                 <p class="cohort-note">Consults for the January group run Dec 26 to Jan 8. <a href="#book">Book a free consult</a>.</p>
+                <p style="flex-basis: 100%; margin: 0;"><a href="https://square.link/u/suSDSmiB" class="btn btn-green" target="_blank" rel="noopener">Join the Founding Cohort — $249/mo</a></p>
             </div>
         </section>
 
@@ -398,43 +403,67 @@
             <h2>Simple monthly pricing.</h2>
             <div class="plans">
                 <div class="plan">
-                    <div class="plan-name"><h3>Starter</h3><p>TIER 1 &middot; ONLINE</p></div>
-                    <p class="plan-desc">Online coaching: program design, form corrections, progress tracking and email support, all in the app.</p>
-                    <p class="plan-price">$99<span>/mo</span></p>
+                    <div class="plan-name"><h3>Online Coaching</h3><p>ONLINE</p></div>
+                    <p class="plan-desc">Online coaching: a custom program built for you, weekly check-ins, full client portal access and form review on your lifts.</p>
+                    <p class="plan-price">$129<span>/mo</span></p>
                     <div class="plan-actions">
                         <a href="https://square.link/u/ylHL6In1" class="btn btn-outline" target="_blank" rel="noopener">Subscribe</a>
                         <a href="#book" class="btn btn-outline">Questions?</a>
                     </div>
                 </div>
                 <div class="plan featured">
-                    <div class="plan-name"><h3>Pro</h3><p>TIER 2 &middot; IN-PERSON</p><span class="badge">MOST POPULAR</span></div>
-                    <p class="plan-desc">In-person and online coaching with personalized programming, nutrition guidance, monthly assessments and priority support.</p>
-                    <p class="plan-price">$249<span>/mo</span></p>
+                    <div class="plan-name"><h3>Pro</h3><p>1X/WEEK &middot; IN-PERSON</p><span class="badge">MOST POPULAR</span></div>
+                    <p class="plan-desc">In-person coaching once a week, with programming for your other days, nutrition guidance, monthly assessments, priority support and full portal access.</p>
+                    <p class="plan-math">4+ sessions a month ($340+ at the single rate), nutrition included. Nutrition coaching ($75/mo value) included.</p>
+                    <p class="plan-founding">January founding cohort: $249/mo locked in for as long as you stay. 5 spots, enrollment Dec 26 to Jan 9.</p>
+                    <div class="plan-actions">
+                        <a href="https://square.link/u/suSDSmiB" class="btn btn-gold" target="_blank" rel="noopener">Join the Founding Cohort — $249/mo</a>
+                    </div>
+                    <p class="plan-price">$249 <span>founding /</span> $299 <span>regular /mo</span></p>
                     <div class="plan-actions">
                         <a href="https://square.link/u/W8YvNyF7" class="btn btn-green" target="_blank" rel="noopener">Subscribe</a>
                         <a href="#book" class="btn btn-outline">Questions?</a>
                     </div>
                 </div>
                 <div class="plan">
-                    <div class="plan-name"><h3>Elite</h3><p>TIER 3 &middot; IN-PERSON</p></div>
-                    <p class="plan-desc">The most hands-on coaching: sport-specific training, advanced nutrition, bi-weekly assessments, recovery protocols and direct phone access.</p>
-                    <p class="plan-price">$499<span>/mo</span></p>
+                    <div class="plan-name"><h3>Elite</h3><p>2X/WEEK &middot; IN-PERSON</p></div>
+                    <p class="plan-desc">The most hands-on coaching: full nutrition coaching, 1-on-1 access between sessions, lifestyle adjustments, bi-weekly assessments and recovery protocols. 3x/week available on request.</p>
+                    <p class="plan-math">8+ sessions a month ($680+ at the single rate), full nutrition included. Nutrition coaching ($75/mo value) included.</p>
+                    <p class="plan-price">$599<span>/mo</span></p>
                     <div class="plan-actions">
                         <a href="https://square.link/u/NByd55h8" class="btn btn-outline" target="_blank" rel="noopener">Subscribe</a>
                         <a href="#book" class="btn btn-outline">Questions?</a>
                     </div>
                 </div>
                 <div class="plan">
-                    <div class="plan-name"><h3>Nutrition</h3><p>ADD-ON</p></div>
-                    <p class="plan-desc">An individualized nutrition guide and check-ins. Add it to any plan, or take it on its own.</p>
+                    <div class="plan-name"><h3>Nutrition Coaching</h3><p>ADD-ON</p></div>
+                    <p class="plan-desc">An individualized nutrition guide and check-ins. Add it to any plan, or take it on its own. Already included with Pro and Elite.</p>
                     <p class="plan-price">$75<span>/mo</span></p>
                     <div class="plan-actions">
                         <a href="https://square.link/u/I1H0J2es" class="btn btn-outline" target="_blank" rel="noopener">Subscribe</a>
                         <a href="#book" class="btn btn-outline">Questions?</a>
                     </div>
                 </div>
+                <div class="plan">
+                    <div class="plan-name"><h3>Single Session</h3><p>ONE SESSION</p></div>
+                    <p class="plan-desc">One in-person session: a movement assessment, coached training and a clear plan for what to work on next.</p>
+                    <p class="plan-price">$85</p>
+                    <div class="plan-actions">
+                        <a href="https://square.link/u/b02ZWBre" class="btn btn-green" target="_blank" rel="noopener">Book a Session — $85</a>
+                        <a href="#book" class="btn btn-outline">Questions?</a>
+                    </div>
+                </div>
+                <div class="plan">
+                    <div class="plan-name"><h3>Competition Prep</h3><p>BY APPLICATION</p></div>
+                    <p class="plan-desc">Powerlifting meet prep: peaking, gear guidance, and I come to you.</p>
+                    <p class="plan-price small">By application</p>
+                    <div class="plan-actions">
+                        <a href="https://calendar.app.google/uceB14mhh3rDk57X7" class="btn btn-green" target="_blank" rel="noopener">Book a Free Consult</a>
+                    </div>
+                </div>
             </div>
             <p class="plan-terms">Select <strong>Subscription</strong> at checkout. Billed monthly. Cancel anytime with 30 days&rsquo; written notice. A short health intake opens right after checkout.</p>
+            <p class="plan-terms">Ways to save: prepay 3 months and get a bonus week free. Military save 10%. Refer a friend and they get half off their first Pro month.</p>
 
             <div class="leadmagnet" id="foundational-four">
                 <div>
@@ -459,6 +488,7 @@
             <details><summary>I have an old injury. Is that a problem?</summary><p>That's a big part of what I do. Corrective exercise training means we work around it, and we start with a movement assessment.</p></details>
             <details><summary>How much time does it take?</summary><p>Your plan is built around your real schedule. We figure that out together on the free call.</p></details>
             <details><summary>Where do we train?</summary><p>In-person sessions are in Clarksville, minutes from Fort Campbell. Online coaching works from anywhere, with your program in the client portal.</p></details>
+            <details><summary>Why not just get a gym trainer?</summary><p>A big-box membership plus four trainer sessions runs about $270/mo with no nutrition plan and no degree-holder. Pro is $299 with full programming and nutrition from an exercise physiologist with a B.S. in Kinesiology.</p></details>
         </section>
 
         <section class="wrap section" id="community" aria-label="Events and client portal">
