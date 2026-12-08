@@ -252,6 +252,19 @@
             .hero-photo img { max-height: 440px; }
         }
     </style>
+    <!-- Microsoft Clarity: heatmaps and session replays -->
+    <script type="text/javascript">
+        (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+        })(window, document, "clarity", "script", "PLACEHOLDER");
+        // Tag clicks on the Tier 2 Pro Subscribe link so those visits can be filtered in Clarity
+        document.addEventListener('click', function (e) {
+            var link = e.target.closest && e.target.closest('a[href*="square.link/u/W8YvNyF7"]');
+            if (link && window.clarity) window.clarity('event', 'pro_subscribe_click');
+        }, true);
+    </script>
 </head>
 <body>
     <header class="header">
@@ -493,6 +506,7 @@
             <p style="margin: 0">&copy; 2026 Functionally Fitness &middot; Clarksville, TN</p>
             <p style="margin: 0"><a href="programs.html">Programs</a> &middot; <a href="corrective-exercise.html">Corrective Exercise</a> &middot; <a href="nutrition.html">Nutrition</a></p>
         </div>
+        <p class="analytics-note" style="max-width: 1100px; margin: 1rem auto 0; padding: 0 20px; text-align: center; font-size: 0.8rem; opacity: 0.85">This site uses Microsoft Clarity to see how visitors use it (clicks, scrolling and pages viewed) so it can be improved. By using the site, you agree that Functionally Fitness and Microsoft can collect and use this data. <a href="https://www.microsoft.com/privacy/privacystatement" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline">Microsoft Privacy Statement</a>.</p>
     </footer>
 
     <div class="consult-bar">
